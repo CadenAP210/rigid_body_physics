@@ -1,0 +1,11 @@
+{
+  "name": "rigid-body-physics",
+  "version": "0.1.0",
+  "description": "A 2D rigid-body physics engine written from scratch in JavaScript, with no dependencies",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "experiments": "node scripts/experiments.js"
+  }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rigid Body Physics</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f6f5f2; --fg: #222; --muted: #777; --panel: #fff; --line: #ddd; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #16171a; --fg: #e8e6e3; --muted: #999; --panel: #202226; --line: #34363b; } }
+  body { margin: 0; font: 14px/1.4 system-ui, sans-serif; background: var(--bg); color: var(--fg); }
+  header { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  header h1 { font-size: 15px; margin: 0 12px 0 0; font-weight: 600; }
+  button { font: inherit; padding: 5px 11px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); cursor: pointer; }
+  button.on { border-color: #2e86ab; color: #2e86ab; }
+  #stats { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+  canvas { display: block; width: 100vw; height: calc(100vh - 52px); touch-action: none; user-select: none; -webkit-user-select: none; }
+  p.hint { position: fixed; bottom: 8px; left: 14px; margin: 0; color: var(--muted); font-size: 12px; pointer-events: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Rigid Body Physics</h1>
+  <span id="scenes"></span>
+  <button id="pause">Pause</button>
+  <button id="step">Step</button>
+  <button id="reset">Reset</button>
+  <span id="stats"></span>
+</header>
+<canvas id="c"></canvas>
+<p class="hint">Drag any object with the mouse.</p>
+<script type="module" src="demo/main.js"></script>
+</body>
+</html>

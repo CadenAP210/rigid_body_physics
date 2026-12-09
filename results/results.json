@@ -1,0 +1,306 @@
+{
+ "stacking": [
+  {
+   "scene": "tower of 10",
+   "warm": true,
+   "iterations": 2,
+   "maxMove": 10.902443591421106,
+   "ke": 5.273026470178799e-12,
+   "standing": false
+  },
+  {
+   "scene": "tower of 10",
+   "warm": true,
+   "iterations": 4,
+   "maxMove": 10.940322748748356,
+   "ke": 0.7501331156471804,
+   "standing": false
+  },
+  {
+   "scene": "tower of 10",
+   "warm": true,
+   "iterations": 8,
+   "maxMove": 0.022035542126806217,
+   "ke": 0.000039488374629385956,
+   "standing": true
+  },
+  {
+   "scene": "tower of 10",
+   "warm": true,
+   "iterations": 16,
+   "maxMove": 0.010688199389813725,
+   "ke": 0.0000018741348563044205,
+   "standing": true
+  },
+  {
+   "scene": "tower of 10",
+   "warm": true,
+   "iterations": 32,
+   "maxMove": 0.005861864021488517,
+   "ke": 0.0000025533031490700696,
+   "standing": true
+  },
+  {
+   "scene": "tower of 10",
+   "warm": false,
+   "iterations": 2,
+   "maxMove": 13.511377554617441,
+   "ke": 0.003979793564496656,
+   "standing": false
+  },
+  {
+   "scene": "tower of 10",
+   "warm": false,
+   "iterations": 4,
+   "maxMove": 16.26449960561472,
+   "ke": 0.003044052401490166,
+   "standing": false
+  },
+  {
+   "scene": "tower of 10",
+   "warm": false,
+   "iterations": 8,
+   "maxMove": 13.151939287846393,
+   "ke": 10.106375751077824,
+   "standing": false
+  },
+  {
+   "scene": "tower of 10",
+   "warm": false,
+   "iterations": 16,
+   "maxMove": 11.300200999087012,
+   "ke": 361.96661814831816,
+   "standing": false
+  },
+  {
+   "scene": "tower of 10",
+   "warm": false,
+   "iterations": 32,
+   "maxMove": 0.15402260909838325,
+   "ke": 0.008520341045951656,
+   "standing": true
+  },
+  {
+   "scene": "pyramid of 210",
+   "warm": true,
+   "iterations": 2,
+   "maxMove": 1.9621649460660289,
+   "ke": 7.67323185544571,
+   "standing": false
+  },
+  {
+   "scene": "pyramid of 210",
+   "warm": true,
+   "iterations": 4,
+   "maxMove": 0.27115129514968656,
+   "ke": 0.0016295841981980243,
+   "standing": true
+  },
+  {
+   "scene": "pyramid of 210",
+   "warm": true,
+   "iterations": 8,
+   "maxMove": 0.05426421537526682,
+   "ke": 1.8453198347448117e-8,
+   "standing": true
+  },
+  {
+   "scene": "pyramid of 210",
+   "warm": true,
+   "iterations": 16,
+   "maxMove": 0.02066865995296859,
+   "ke": 6.2521003532591046e-15,
+   "standing": true
+  },
+  {
+   "scene": "pyramid of 210",
+   "warm": true,
+   "iterations": 32,
+   "maxMove": 0.009686131774167257,
+   "ke": 3.179626954989083e-26,
+   "standing": true
+  },
+  {
+   "scene": "pyramid of 210",
+   "warm": false,
+   "iterations": 2,
+   "maxMove": 82.5615769676937,
+   "ke": 14602.748046287954,
+   "standing": false
+  },
+  {
+   "scene": "pyramid of 210",
+   "warm": false,
+   "iterations": 4,
+   "maxMove": 7.7859996570166,
+   "ke": 22.19592588750434,
+   "standing": false
+  },
+  {
+   "scene": "pyramid of 210",
+   "warm": false,
+   "iterations": 8,
+   "maxMove": 5.191635046894701,
+   "ke": 5.280343259317209,
+   "standing": false
+  },
+  {
+   "scene": "pyramid of 210",
+   "warm": false,
+   "iterations": 16,
+   "maxMove": 2.5315503944461746,
+   "ke": 1.8208985283078816,
+   "standing": false
+  },
+  {
+   "scene": "pyramid of 210",
+   "warm": false,
+   "iterations": 32,
+   "maxMove": 1.0379463365215755,
+   "ke": 0.26683281498229117,
+   "standing": false
+  }
+ ],
+ "pendulum": [
+  {
+   "hz": 60,
+   "period": 3.0422107282503834,
+   "exact": 3.0465268480550143,
+   "relError": -0.0014167345373589592,
+   "energyDrift": -0.06533428428619284
+  },
+  {
+   "hz": 120,
+   "period": 3.0465790874377787,
+   "exact": 3.0465268480550143,
+   "relError": 0.000017147192645878627,
+   "energyDrift": -0.004251206940907909
+  },
+  {
+   "hz": 240,
+   "period": 3.0467149067702763,
+   "exact": 3.0465268480550143,
+   "relError": 0.00006172888821975246,
+   "energyDrift": 0.002461355137598062
+  },
+  {
+   "hz": 480,
+   "period": 3.0465964810854254,
+   "exact": 3.0465268480550143,
+   "relError": 0.000022856529380508023,
+   "energyDrift": 0.0018580425809005432
+  },
+  {
+   "hz": 960,
+   "period": 3.04654708519165,
+   "exact": 3.0465268480550143,
+   "relError": 0.000006642691052833569,
+   "energyDrift": 0.0010182044021611494
+  },
+  {
+   "hz": 1920,
+   "period": 3.046532259801049,
+   "exact": 3.0465268480550143,
+   "relError": 0.0000017763657780697815,
+   "energyDrift": 0.0005217227295635554
+  }
+ ],
+ "bounce": [
+  {
+   "e": 0.2,
+   "ratio": 0.0375212800000031,
+   "theory": 0.04000000000000001
+  },
+  {
+   "e": 0.4,
+   "ratio": 0.1583804800000016,
+   "theory": 0.16000000000000003
+  },
+  {
+   "e": 0.6,
+   "ratio": 0.3596032000000013,
+   "theory": 0.36
+  },
+  {
+   "e": 0.8,
+   "ratio": 0.641189440000002,
+   "theory": 0.6400000000000001
+  },
+  {
+   "e": 0.95,
+   "ratio": 0.9051176800000003,
+   "theory": 0.9025
+  }
+ ],
+ "incline": [
+  {
+   "deg": 15,
+   "mu": 0.4,
+   "measured": 0,
+   "theory": 0
+  },
+  {
+   "deg": 25,
+   "mu": 0.4,
+   "measured": 0.5895333913444467,
+   "theory": 0.589533391344447
+  },
+  {
+   "deg": 30,
+   "mu": 0.2,
+   "measured": 3.205858157774946,
+   "theory": 3.205858157774931
+  },
+  {
+   "deg": 40,
+   "mu": 0.5,
+   "measured": 2.548298457526365,
+   "theory": 2.548298457526363
+  },
+  {
+   "deg": 50,
+   "mu": 0.8,
+   "measured": 2.47029882617721,
+   "theory": 2.4702988261772134
+  }
+ ],
+ "speed": [
+  {
+   "bodies": 103,
+   "msPerStep": 0.4000850666666641,
+   "contacts": 179,
+   "pairsTested": 230,
+   "allPairs": 5253
+  },
+  {
+   "bodies": 203,
+   "msPerStep": 1.0263767333333362,
+   "contacts": 307,
+   "pairsTested": 488,
+   "allPairs": 20503
+  },
+  {
+   "bodies": 403,
+   "msPerStep": 2.2594406250000096,
+   "contacts": 683,
+   "pairsTested": 1017,
+   "allPairs": 81003
+  },
+  {
+   "bodies": 803,
+   "msPerStep": 4.538820833333315,
+   "contacts": 1098,
+   "pairsTested": 1666,
+   "allPairs": 322003
+  }
+ ],
+ "cradle": {
+  "velocities": [
+   -0.0004442721411508573,
+   -0.000305171412980605,
+   -0.00030214227742199335,
+   -0.0002991128974550504,
+   3.698758492239381
+  ]
+ }
+}
